@@ -16,7 +16,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/husker-dev/native-kt-swift.git",
-                 from: "4.0.9")
+                 from: "4.1.0")
     ],
     targets: [
         .target(
